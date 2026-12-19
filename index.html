@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta http-equiv="refresh" content="900">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Workstations</title>
+<style>
+:root{--bg:#f6f7f9;--fg:#1b2430;--mut:#667085;--card:#fff;--line:#e3e6ea;--ok:#1a7f37;--warn:#9a6700;--bad:#cf222e;--busy:#0969da}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141a;--fg:#e6edf3;--mut:#8b949e;--card:#161b22;--line:#2b323b;--ok:#3fb950;--warn:#d29922;--bad:#f85149;--busy:#58a6ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:900px;margin:0 auto;padding:20px 16px}h1{font-size:22px;margin:0 0 4px}h2{font-size:16px;margin:22px 0 8px}
+.mut{color:var(--mut);font-size:13px}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}.tile .l{color:var(--mut);font-size:12px}.tile .v{font-size:18px;font-weight:600}
+.tile.ok .v,td.ok{color:var(--ok)}.tile.warn .v,td.warn{color:var(--warn)}.tile.bad .v,td.bad,.bad{color:var(--bad)}td.busy{color:var(--busy);font-weight:600}td.idle{color:var(--mut)}
+#old{display:none;background:var(--bad);color:#fff;padding:8px 12px;border-radius:8px;margin:0 0 12px;font-weight:600}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px}
+th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{font-size:12px;color:var(--mut);font-weight:600}td.r,th.r{text-align:right}
+a{color:inherit}
+</style></head><body><main>
+<div id="old"></div>
+<h1>Workstations</h1>
+<div class="mut">Network watch: Sat 19 Dec 20:24 &middot; queue: Sat 19 Dec 20:29 &middot; published <span id="pub" data-t="2026-12-19T19:29:15Z">Sat 19 Dec 20:29</span></div>
+<h2>Network</h2><div class="tiles"><div class="tile ok"><div class="l">Gateway</div><div class="v">0 % loss</div></div><div class="tile ok"><div class="l">DHCP server ping</div><div class="v">0 % loss</div></div><div class="tile ok"><div class="l">DNS servers resolving</div><div class="v">2 / 2</div></div><div class="tile ok"><div class="l">Server lease</div><div class="v">7.0 h left</div></div><div class="tile ok"><div class="l">Restart hold</div><div class="v">off</div></div><div class="tile ok"><div class="l">PCs reachable</div><div class="v">12 / 12</div></div><div class="tile ok"><div class="l">Remote Desktop port answers</div><div class="v">12 / 12</div></div></div>
+<h2>Network, last 24 h</h2><div class="tiles"><div class="tile ok"><div class="l">Gateway loss, worst</div><div class="v">0 %</div></div><div class="tile ok"><div class="l">A DNS server failing</div><div class="v">0 of 289 checks</div></div><div class="tile ok"><div class="l">DHCP server ping lost</div><div class="v">0 of 289 checks</div></div><div class="tile ok"><div class="l">DHCP failures (server)</div><div class="v">0</div></div><div class="tile ok"><div class="l">PCs down at once, most</div><div class="v">0</div></div><div class="tile ok"><div class="l">PCs on 169.254 at once, most</div><div class="v">0</div></div></div>
+<h2>Queue</h2><div class="tiles"><div class="tile "><div class="l">PCs computing / free / idle</div><div class="v">11 / 0 / 1</div></div><div class="tile ok"><div class="l">Dispatcher</div><div class="v">running</div></div><div class="tile "><div class="l">Models computing (queue)</div><div class="v">43</div></div><div class="tile "><div class="l">Jobs running</div><div class="v">30</div></div><div class="tile "><div class="l">Jobs queued</div><div class="v">1</div></div><div class="tile warn"><div class="l">Failed (kept)</div><div class="v">15</div></div><div class="tile ok"><div class="l">DIANA licences in use</div><div class="v">43 / 88</div></div><div class="tile "><div class="l">PCs free / dormant / background</div><div class="v">0 / 0 / 0</div></div></div>
+<h2>PCs</h2><div class="tw"><table><thead><tr><th>PC</th><th>Network</th><th>Now</th><th class="r">Queue models</th><th class="r">Logger</th><th class="r">Up</th><th>Version</th><th class="r">C: free</th><th class="r">Data free</th><th>Disks</th></tr></thead><tbody>
+<tr><td>TUD~192</td><td class="ok">ok</td><td class="busy">Computing</td><td class="r busy">7</td><td class="r">4 min</td><td class="r">19 d</td><td>1.90</td><td class="r">47 GB</td><td class="r">4098 GB</td><td class="ok">ok</td></tr>
+<tr><td>TUD~742</td><td class="ok">ok</td><td class="busy">Computing</td><td class="r busy">2</td><td class="r">6 min</td><td class="r">5 d</td><td>1.90</td><td class="r">254 GB</td><td class="r">3714 GB</td><td class="ok">ok</td></tr>
+<tr><td>TUD~775</td><td class="ok">ok</td><td class="busy">Computing</td><td class="r busy">3</td><td class="r">6 min</td><td class="r">3 d</td><td>1.90</td><td class="r">287 GB</td><td class="r">4452 GB</td><td class="ok">ok</td></tr>
+<tr><td>TUD~106</td><td class="ok">ok</td><td class="busy">Computing</td><td class="r busy">4</td><td class="r">10 min</td><td class="r">5 d</td><td>1.90</td><td class="r">292 GB</td><td class="r">5171 GB</td><td class="ok">ok</td></tr>
+<tr><td>TUD~881</td><td class="ok">ok</td><td class="idle">Idle</td><td class="r idle">0</td><td class="r">5 min</td><td class="r">14 d</td><td>1.90</td><td class="r">244 GB</td><td class="r">4863 GB</td><td class="ok">ok</td></tr>
+<tr><td>TUD~537</td><td class="ok">ok</td><td class="busy">Computing</td><td class="r busy">4</td><td class="r">7 min</td><td class="r">3 d</td><td>1.90</td><td class="r">165 GB</td><td class="r">4534 GB</td><td class="ok">ok</td></tr>
+<tr><td>TUD~697</td><td class="ok">ok</td><td class="busy">Computing</td><td class="r busy">1</td><td class="r">7 min</td><td class="r">11 d</td><td>1.90</td><td class="r">236 GB</td><td class="r">4228 GB</td><td class="ok">ok</td></tr>
+<tr><td>TUD~284</td><td class="ok">ok</td><td class="busy">Computing</td><td class="r busy">3</td><td class="r">2 min</td><td class="r">9 d</td><td>1.90</td><td class="r">356 GB</td><td class="r">976 GB</td><td class="ok">ok</td></tr>
+<tr><td>TUD~285</td><td class="ok">ok</td><td class="busy">Computing</td><td class="r busy">1</td><td class="r">2 min</td><td class="r">22 d</td><td>1.90</td><td class="r">602 GB</td><td class="r">1201 GB</td><td class="ok">ok</td></tr>
+<tr><td>TUD~354</td><td class="ok">ok</td><td class="busy">Computing</td><td class="r busy">5</td><td class="r">5 min</td><td class="r">2 d</td><td>1.90</td><td class="r">130 GB</td><td class="r">952 GB</td><td class="ok">ok</td></tr>
+<tr><td>TUD~363</td><td class="ok">ok</td><td class="busy">Computing</td><td class="r busy">7</td><td class="r">4 min</td><td class="r">7 d</td><td>1.90</td><td class="r">247 GB</td><td class="r">1638 GB</td><td class="ok">ok</td></tr>
+<tr><td>TUD~419</td><td class="ok">ok</td><td class="busy">Computing</td><td class="r busy">6</td><td class="r">2 min</td><td class="r">12 d</td><td>1.90</td><td class="r">190 GB</td><td class="r">3663 GB</td><td class="ok">ok</td></tr>
+</tbody></table></div>
+</main>
+<script>(function(){var e=document.getElementById('pub'),t=Date.parse(e.getAttribute('data-t')),m=(Date.now()-t)/60000;
+if(m>45){var o=document.getElementById('old');o.textContent='Last published '+(m<120?Math.round(m)+' min':Math.round(m/60)+' h')+' ago: the server could not publish (network, signed out, or the token expired).';o.style.display='block';}})();</script>
+</body></html>
